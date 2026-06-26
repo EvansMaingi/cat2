@@ -1,0 +1,67 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.video-container{
+    width:100%;
+}
+
+video{
+    width:100%;
+    max-width:800px;
+    height:auto;
+    border-radius:8px;
+}
+
+.description{
+    margin:20px 0;
+    font-size:18px;
+}
+
+button{
+    padding:12px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:focus{
+    outline:3px solid black;
+}
+
+/* Responsive Design */
+@media (max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    .description{
+        font-size:16px;
+    }
+
+    button{
+        width:100%;
+    }
+}
